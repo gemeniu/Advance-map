@@ -1,0 +1,5 @@
+{
+  "name": "WORLDVIEW ULTRA",
+  "description": "Multi-Layer Flight Intelligence Platform with real-time tracking, anomaly detection, and geospatial analytics.",
+  "requestFramePermissions": ["geolocation"]
+}
